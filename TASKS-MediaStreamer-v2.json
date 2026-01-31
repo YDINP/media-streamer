@@ -1,0 +1,284 @@
+{
+  "project": "Media Streamer v2.0",
+  "created": "2026-01-30",
+  "phases": [
+    {
+      "id": "phase1",
+      "name": "UI/UX Features",
+      "tasks": [
+        {
+          "id": "1.1",
+          "title": "Dark/Light Mode Toggle",
+          "description": "Implement theme toggle with CSS variables",
+          "priority": "high",
+          "status": "pending",
+          "subtasks": [
+            "Add CSS variables for colors",
+            "Create dark and light theme classes",
+            "Add toggle button in header",
+            "Save preference to localStorage",
+            "Apply theme on page load"
+          ],
+          "acceptance": "Theme persists across sessions"
+        },
+        {
+          "id": "1.2",
+          "title": "Grid/List View Toggle",
+          "description": "Toggle between grid and list view for file display",
+          "priority": "high",
+          "status": "pending",
+          "subtasks": [
+            "Create list view CSS styles",
+            "Add view toggle button",
+            "Implement view switching logic",
+            "Save preference to localStorage"
+          ],
+          "acceptance": "Both views display all file info correctly"
+        },
+        {
+          "id": "1.3",
+          "title": "Thumbnail Size Slider",
+          "description": "Slider to adjust thumbnail size",
+          "priority": "medium",
+          "status": "pending",
+          "subtasks": [
+            "Add range slider UI",
+            "Connect slider to grid-template-columns",
+            "Save preference to localStorage"
+          ],
+          "acceptance": "Thumbnails resize smoothly"
+        },
+        {
+          "id": "1.4",
+          "title": "File Sort Options",
+          "description": "Sort files by name, date, size, type",
+          "priority": "high",
+          "status": "pending",
+          "subtasks": [
+            "Add sort dropdown UI",
+            "Implement sort functions",
+            "Apply sort to file list"
+          ],
+          "acceptance": "All sort options work correctly"
+        },
+        {
+          "id": "1.5",
+          "title": "Search Function",
+          "description": "Real-time file name search/filter",
+          "priority": "high",
+          "status": "pending",
+          "subtasks": [
+            "Add search input field",
+            "Implement filter logic",
+            "Show/hide files based on search"
+          ],
+          "acceptance": "Search filters files in real-time"
+        }
+      ]
+    },
+    {
+      "id": "phase2",
+      "name": "Media Viewer Enhancements",
+      "tasks": [
+        {
+          "id": "2.1",
+          "title": "Slideshow Mode",
+          "description": "Auto-advance images with configurable interval",
+          "priority": "medium",
+          "status": "pending",
+          "subtasks": [
+            "Add slideshow button to viewer",
+            "Implement auto-advance timer",
+            "Add interval selection (3s, 5s, 10s)",
+            "Add play/pause controls"
+          ],
+          "acceptance": "Slideshow advances through images automatically"
+        },
+        {
+          "id": "2.2",
+          "title": "Image Zoom",
+          "description": "Mouse wheel zoom for images",
+          "priority": "medium",
+          "status": "pending",
+          "subtasks": [
+            "Add wheel event listener",
+            "Implement zoom transform",
+            "Add double-click to reset",
+            "Constrain zoom range (0.5x-4x)"
+          ],
+          "acceptance": "Smooth zoom in/out with wheel"
+        },
+        {
+          "id": "2.3",
+          "title": "Image Rotation",
+          "description": "90-degree rotation buttons",
+          "priority": "low",
+          "status": "pending",
+          "subtasks": [
+            "Add rotation buttons to viewer",
+            "Implement rotation transform",
+            "Track rotation state"
+          ],
+          "acceptance": "Images rotate correctly"
+        },
+        {
+          "id": "2.4",
+          "title": "Video Speed Control",
+          "description": "Playback speed options",
+          "priority": "medium",
+          "status": "pending",
+          "subtasks": [
+            "Add speed dropdown to video viewer",
+            "Implement playbackRate changes",
+            "Show current speed indicator"
+          ],
+          "acceptance": "Video plays at selected speed"
+        },
+        {
+          "id": "2.5",
+          "title": "Video A-B Repeat",
+          "description": "Loop between two points",
+          "priority": "low",
+          "status": "pending",
+          "subtasks": [
+            "Add A/B marker buttons",
+            "Store marker timestamps",
+            "Implement loop logic",
+            "Visual indicator for markers"
+          ],
+          "acceptance": "Video loops between A and B points"
+        },
+        {
+          "id": "2.6",
+          "title": "PIP Mode",
+          "description": "Picture-in-Picture for videos",
+          "priority": "medium",
+          "status": "pending",
+          "subtasks": [
+            "Add PIP button",
+            "Implement requestPictureInPicture API",
+            "Handle PIP exit"
+          ],
+          "acceptance": "Video plays in PIP window"
+        }
+      ]
+    },
+    {
+      "id": "phase3",
+      "name": "Convenience Features",
+      "tasks": [
+        {
+          "id": "3.1",
+          "title": "Favorites System",
+          "description": "Bookmark files for quick access",
+          "priority": "high",
+          "status": "pending",
+          "subtasks": [
+            "Create favorites.json storage",
+            "Add star button to file items",
+            "Add favorites tab/section",
+            "Implement add/remove favorites API"
+          ],
+          "acceptance": "Favorites persist and display correctly"
+        },
+        {
+          "id": "3.2",
+          "title": "Recent History",
+          "description": "Track recently viewed files",
+          "priority": "medium",
+          "status": "pending",
+          "subtasks": [
+            "Store history in localStorage",
+            "Add history panel/tab",
+            "Limit to 50 items",
+            "Add clear history option"
+          ],
+          "acceptance": "History shows recently viewed files"
+        },
+        {
+          "id": "3.3",
+          "title": "Multi-Select ZIP Download",
+          "description": "Download multiple files as ZIP",
+          "priority": "high",
+          "status": "pending",
+          "subtasks": [
+            "Add archiver dependency",
+            "Add checkbox selection mode",
+            "Create ZIP download API endpoint",
+            "Show selection count and download button"
+          ],
+          "acceptance": "Selected files download as ZIP"
+        },
+        {
+          "id": "3.4",
+          "title": "QR Code Display",
+          "description": "Show tunnel URL as QR code",
+          "priority": "medium",
+          "status": "pending",
+          "subtasks": [
+            "Add qrcode dependency",
+            "Create QR generation endpoint",
+            "Add QR button to header",
+            "Display QR in modal"
+          ],
+          "acceptance": "QR code scans to correct URL"
+        }
+      ]
+    },
+    {
+      "id": "phase4",
+      "name": "Admin Features",
+      "tasks": [
+        {
+          "id": "4.1",
+          "title": "Folder Creation",
+          "description": "Create subfolders in uploads",
+          "priority": "medium",
+          "status": "pending",
+          "subtasks": [
+            "Add folder creation API",
+            "Add create folder button (admin only)",
+            "Add folder name input modal",
+            "Refresh folder list after creation"
+          ],
+          "acceptance": "New folders appear and are usable"
+        },
+        {
+          "id": "4.2",
+          "title": "Disk Usage Display",
+          "description": "Show disk space usage",
+          "priority": "low",
+          "status": "pending",
+          "subtasks": [
+            "Create disk usage API endpoint",
+            "Add usage bar to sidebar",
+            "Show used/total space"
+          ],
+          "acceptance": "Disk usage displays accurately"
+        },
+        {
+          "id": "4.3",
+          "title": "Video Thumbnails",
+          "description": "Generate thumbnails for videos",
+          "priority": "medium",
+          "status": "pending",
+          "subtasks": [
+            "Check ffmpeg availability",
+            "Create thumbnail generation function",
+            "Cache thumbnails in thumbnails/ folder",
+            "Fallback to icon if ffmpeg unavailable",
+            "Serve thumbnails via API"
+          ],
+          "acceptance": "Video thumbnails display or fallback gracefully"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_tasks": 17,
+    "phase1_tasks": 5,
+    "phase2_tasks": 6,
+    "phase3_tasks": 4,
+    "phase4_tasks": 3
+  }
+}

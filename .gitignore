@@ -1,0 +1,8 @@
+node_modules/
+uploads/
+thumbnails/
+comments.json
+favorites.json
+config.json
+*.log
+.DS_Store
